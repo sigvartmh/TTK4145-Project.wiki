@@ -4,4 +4,4 @@ An implementation of a real-time distributed system for controlling elevators. W
 
 ### Modules
 * [Network](network)
-* Driver /Interface for comidilib
+* [Driver](Driver): An interface to Comedilib (the real elevator) or the simulator
